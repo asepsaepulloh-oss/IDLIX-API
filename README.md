@@ -2,7 +2,7 @@
 
 [![License](https://img.shields.io/badge/license-MIT-green)](https://github.com/annurdien/IDLIX-API/blob/main/LICENSE)
 
-A REST API that scrapes `https://z2.idlixku.com/` using **Puppeteer + stealth plugin** to bypass Cloudflare and extract all available content data.
+A REST API that scrapes `https://z4.idlixku.com/` using **Puppeteer + stealth plugin** to bypass Cloudflare and extract all available content data.
 
 ## Features
 
