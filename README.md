@@ -115,7 +115,7 @@ All responses follow the envelope:
     "director": { "name": "Han Yan", "url": "..." },
     "cast": [{ "name": "Dylan Wang", "character": "Xu Tianbiao", "image": "..." }],
     "trailer": "https://www.youtube.com/watch?v=...",
-    "watchUrl": "https://z2.idlixku.com/movie/per-aspera-ad-astra-2026?play=1",
+    "watchUrl": "https://z4.idlixku.com/movie/per-aspera-ad-astra-2026?play=1",
     "streamUrl": null,
     "keywords": ["virtual reality", "dream realm"],
     "recommendations": [...]
@@ -222,7 +222,7 @@ See [`.env.example`](.env.example) for all available configuration options.
 
 | Variable | Default | Description |
 |----------|---------|-------------|
-| `IDLIX_BASE_URL` | `https://z2.idlixku.com` | Upstream site URL |
+| `IDLIX_BASE_URL` | `https://z4.idlixku.com` | Upstream site URL |
 | `PORT` | `3000` | API server port |
 | `STEALTH_API_URL` | `http://localhost:8191` | URL of the Stealth service |
 | `CACHE_TTL_DETAIL` | `2` | Detail page cache (hours) |
